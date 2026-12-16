@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Single-page app: every non-file path serves index.html (clean URLs + back/forward)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

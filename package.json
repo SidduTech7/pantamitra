@@ -1,0 +1,1 @@
+{ "name": "pantamitra", "version": "1.0.0", "private": true, "type": "module", "description": "PantaMitra — AI agriculture platform (static site + Netlify Functions)", "engines": { "node": ">=18" }, "scripts": { "dev": "netlify dev", "serve": "node scripts/serve.mjs" }, "author": "G Siddharth" }
